@@ -30,7 +30,7 @@
 **Renamed**
 - Repository `Algorithmic-Problem-Solutions` to `algorithm-problems-python`; folders to `problems/NN-name/`; the PDF moved to `docs/algorithms-tasks-2024.pdf`.
 
-## 2025-10-20 to 2025-10-23 - Original version
+## 2025-10-20 to 2026-04-13 - Original version
 
 - Ten problems from the "Algorithms Practical Tasks 2024" sheet uploaded as Python scripts, each with a README (description, pseudo-code, complexity, sample run).
 - A pull request fixed the Max Product of Three README and script.

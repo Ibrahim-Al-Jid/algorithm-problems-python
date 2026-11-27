@@ -30,7 +30,7 @@
 **اتغيّر اسمه**
 - الريبو من `Algorithmic-Problem-Solutions` إلى `algorithm-problems-python`؛ الفولدرات إلى `problems/NN-name/`؛ ملف الـ PDF اتنقل إلى `docs/algorithms-tasks-2024.pdf`.
 
-## من 2025-10-20 إلى 2025-10-23 - النسخة الأصلية
+## من 2025-10-20 إلى 2026-04-13 - النسخة الأصلية
 
 - عشر مسائل من ورقة "Algorithms Practical Tasks 2024" اترفعت كسكريبتات Python، لكل مسألة README (وصف وpseudo-code وتعقيد وتجربة).
 - Pull request صلّح README وسكريبت المسألة 1.
