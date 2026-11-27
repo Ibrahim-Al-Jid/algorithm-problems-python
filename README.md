@@ -56,4 +56,4 @@ results/test_output.txt        saved test run
 
 ## License
 
-MIT, see [LICENSE](LICENSE).
+MIT, see [LICENSE](LICENSE). History: [CHANGELOG.md](CHANGELOG.md).

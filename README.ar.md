@@ -55,4 +55,4 @@ results/test_output.txt        نتيجة تشغيل الاختبارات
 
 ## الترخيص
 
-MIT، شوف [LICENSE](LICENSE).
+MIT، شوف [LICENSE](LICENSE). السجل: [CHANGELOG.ar.md](CHANGELOG.ar.md).
