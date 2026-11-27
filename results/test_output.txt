@@ -1,0 +1,33 @@
+test_examples (test_solutions.TestBalanced) ... ok
+test_matches_bruteforce (test_solutions.TestBalanced) ... ok
+test_pair_of_single_letters_is_balanced (test_solutions.TestBalanced) ... ok
+test_make_symmetric (test_solutions.TestCandles) ... ok
+test_spec_example (test_solutions.TestCandles) ... ok
+test_symmetric (test_solutions.TestCandles) ... ok
+test_examples (test_solutions.TestDiagonal) ... ok
+test_edges (test_solutions.TestDistinct) ... ok
+test_example (test_solutions.TestDistinct) ... ok
+test_generator_100k (test_solutions.TestDistinct) ... ok
+test_example (test_solutions.TestDominator) ... ok
+test_matches_bruteforce (test_solutions.TestDominator) ... ok
+test_none_and_empty (test_solutions.TestDominator) ... ok
+test_bad_k (test_solutions.TestKth) ... ok
+test_examples (test_solutions.TestKth) ... ok
+test_random (test_solutions.TestKth) ... ok
+test_examples (test_solutions.TestMaxProduct) ... ok
+test_matches_sorted_reference (test_solutions.TestMaxProduct) ... ok
+test_too_short (test_solutions.TestMaxProduct) ... ok
+test_two_negatives (test_solutions.TestMaxProduct) ... ok
+test_examples (test_solutions.TestMedian) ... ok
+test_random (test_solutions.TestMedian) ... ok
+test_examples (test_solutions.TestTriangle) ... ok
+test_fast_matches_slow (test_solutions.TestTriangle) ... ok
+test_range (test_solutions.TestTriangle) ... ok
+test_examples (test_solutions.TestWiggle) ... ok
+test_odd_length_keeps_all_elements (test_solutions.TestWiggle) ... ok
+test_random_distinct (test_solutions.TestWiggle) ... ok
+
+----------------------------------------------------------------------
+Ran 28 tests in 0.080s
+
+OK
